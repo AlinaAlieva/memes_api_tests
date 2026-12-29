@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# project
+.idea/
+allure-results/
+token.txt
+.DS_Store
